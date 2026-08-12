@@ -1,0 +1,59 @@
+{
+  "teams": {
+    "n_teams_stats_source": 14,
+    "n_teams_roster_source": 15,
+    "n_teams_final": 15,
+    "note": "AL Sadd - Qatar has no match in stats.xlsx (not a UAE Pro League club); kept as roster-only team."
+  },
+  "player_matching": {
+    "stats_identities_total": 456,
+    "matched_to_roster": 314,
+    "unmatched": 142,
+    "demoted_for_1to1_conflict": 7,
+    "multi_team_stats_identities": 18,
+    "threshold": 70,
+    "note": "Unmatched stats identities are kept in the model (players table gains a roster-less row) rather than dropped, since dropping would silently delete match statistics. See README for why coverage is well under 100%. multi_team_stats_identities counts stats.xlsx player_ids appearing under more than one team_id -- consistent with possible mid-season team changes, but not confirmed as transfers by the source data."
+  },
+  "roster_dedupe": {
+    "rows_in": 1011,
+    "exact_duplicate_rows_dropped": 1,
+    "rows_out": 1010,
+    "player_id_values_reused_across_different_names": 2,
+    "player_id_values_reused_for_same_name_across_teams": 7,
+    "note": "player_id in Players.xlsx is not always unique per person; a surrogate player_key was generated instead of relying on the source id as a primary key. The same-name/multiple-teams cases may reflect transfers or repeated export records; this is not assumed to be transfers without additional source evidence."
+  },
+  "matches": {
+    "n_matches": 121,
+    "matches_without_exactly_two_teams": 0
+  },
+  "player_match_stats": {
+    "raw_event_rows": 42073,
+    "duplicate_match_player_stat_keys_collapsed": 0,
+    "wide_fact_rows": 5378,
+    "stat_columns_kept": [
+      "minsPlayed",
+      "gameStarted",
+      "goals",
+      "goalAssist",
+      "totalScoringAtt",
+      "ontargetScoringAtt",
+      "totalPass",
+      "accuratePass",
+      "totalTackle",
+      "wonTackle",
+      "totalClearance",
+      "totalThrows",
+      "fouls",
+      "wasFouled",
+      "yellowCard",
+      "redCard",
+      "secondYellow",
+      "saves",
+      "goalsConceded",
+      "cleanSheet",
+      "penaltySave",
+      "totalSubOn",
+      "totalSubOff"
+    ]
+  }
+}

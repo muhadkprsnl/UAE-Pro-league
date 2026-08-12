@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "players",
+    "source_path": "C:\\Users\\Muhad K\\Downloads\\uae_football_pipeline_4\\project\\source_files\\Players.xlsx",
+    "staged_path": "C:\\Users\\Muhad K\\Downloads\\uae_football_pipeline_4\\project\\data\\raw\\Players.xlsx",
+    "retrieved_at_utc": "2026-08-12T10:39:19.839889+00:00",
+    "sha256": "a75da380d9fc1ec12f1a9abcd5090f64a30d2b2e90954f7396239a5bf28df701",
+    "rows": 1011,
+    "columns": [
+      "player_id",
+      "player",
+      "player_category",
+      "weight",
+      "height",
+      "position",
+      "team_id",
+      "season"
+    ]
+  },
+  {
+    "dataset": "stats",
+    "source_path": "C:\\Users\\Muhad K\\Downloads\\uae_football_pipeline_4\\project\\source_files\\stats.xlsx",
+    "staged_path": "C:\\Users\\Muhad K\\Downloads\\uae_football_pipeline_4\\project\\data\\raw\\stats.xlsx",
+    "retrieved_at_utc": "2026-08-12T10:39:24.124841+00:00",
+    "sha256": "3eb4f2c652111c7a3798f1da4b7c3bcc3a4c57107ea18bbd149e0d68ba1dff6a",
+    "rows": 42073,
+    "columns": [
+      "match_id",
+      "team_id",
+      "player_id",
+      "stat_type",
+      "stat_value",
+      "nationality",
+      "team_name",
+      "player_name",
+      "player_name_short",
+      "date_of_birth",
+      "position",
+      "match_date"
+    ]
+  }
+]
